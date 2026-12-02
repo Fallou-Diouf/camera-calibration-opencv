@@ -168,8 +168,8 @@ Ces résultats montrent une bonne cohérence entre les points détectés dans le
 Cloner le dépôt :
 
 ```bash
-git clone <URL_DU_DEPOT>
-cd <NOM_DU_DEPOT>
+git clone https://github.com/Fallou-Diouf/camera-calibration-opencv
+cd camera-calibration-opencv
 ```
 
 Créer un environnement virtuel :
